@@ -66,3 +66,7 @@ saved and the game closes completely.
 ## Uninstall
 
 Delete the game's folder (Windows, Linux) or drag **Hindi Yatra.app** to the Bin (Mac).
+
+## Privacy
+
+The game collects no personal data. See the [privacy policy](PRIVACY.md).
