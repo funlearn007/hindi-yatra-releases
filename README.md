@@ -1,6 +1,6 @@
 # Hindi Yatra · हिंदी यात्रा
 
-Learn Hindi as a game: letters, words, stories, tours of India and missions.
+Learn Hindi as a game: letters, words, counting, sentences and stories.
 
 ## 1. Download
 
@@ -55,7 +55,7 @@ offers to open this page, so you can download the new version and install it as 
 
 1. Make your traveller: name, age group and the scripts you want to see (Hindi, Roman, English).
 2. Make your avatar, then choose a level on the home screen.
-3. Each topic has **Learn**, **Practice** and **Quiz**. Tours and missions take you across India.
+3. Each topic has **Learn**, **Practice** and **Quiz**.
 4. The 👁 button starts an eye break. The game also reminds you to rest your eyes.
 
 ## 5. Close
