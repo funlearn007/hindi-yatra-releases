@@ -12,8 +12,16 @@ send your name, progress or any other information anywhere.
 
 ## What stays on your computer
 
-Your traveller name, age group, avatar, settings and learning progress are saved only on your
-own computer, so the game can remember them. Deleting the game's data (or uninstalling the
+The game saves these only on your own computer, so it can remember them:
+
+- the traveller's name (a nickname you type) and age group,
+- the avatar you make and the scripts you chose (Hindi, Roman, English),
+- learning progress, points and rewards,
+- pages you write in your own book (मेरी किताब),
+- play time and eye-break timing,
+- settings (sound, voice, look).
+
+None of this is sent anywhere. It never leaves your computer. Deleting the game's data (or uninstalling the
 Microsoft Store version) removes them.
 
 ## Internet use
