@@ -53,10 +53,26 @@ offers to open this page, so you can download the new version and install it as 
 
 ## 4. Use
 
-1. Make your traveller: name, age group and the scripts you want to see (Hindi, Roman, English).
-2. Make your avatar, then choose a level on the home screen.
-3. Each topic has **Learn**, **Practice** and **Quiz**.
-4. The 👁 button starts an eye break. The game also reminds you to rest your eyes.
+**First start: the Admin**
+1. The game asks you to set up the family's **Admin** account: a name and a password (at least 6 characters).
+2. It shows a **recovery code** once. Copy it and keep it somewhere safe. Only this code can reset a forgotten password.
+3. You can set a PIN for the Admin's own card, or do it later. Then a short guide explains the app.
+
+**The Admin Console** (🔑 on the player cards, with the Admin password)
+- **Add user:** add a player and choose their age, the scripts they see, their eye-break time and an optional PIN. You also choose which settings each player may change.
+- **Add Admin:** add another Admin, with their own password.
+- **Export / Import:** save a player to a file, or bring one in from another computer.
+- **Delete user** and **Daily routine:** plan good habits and tick them off each day. Players earn stars for them.
+- **⏏ Exit** goes back to the player cards.
+
+**Playing**
+1. Pick your card on the player cards. The first time, a short demo shows how the app works.
+2. Home has three rows: **Learn and Practice** (levels 1 to 6 and more), **Games**, and **Missions** (coming soon).
+3. Each topic has **Learn**, **Practice** and **Quiz**. Lessons earn **❤ hearts** and **⭐ stars**.
+4. Stars unlock a game, and each play costs one heart. The games are Catch the letter, What is this?, Memory pairs, Word builder, Odd one out and Matra fix. The first Admin (👑 Super Admin) plays every game free, to try them out.
+5. **Routine** on Home shows your daily routine and charts. **My avatar** changes your look.
+6. The 👁 button starts an eye break, of about 7 minutes. The game also reminds you to rest your eyes.
+7. The ⛶ button at the bottom right switches full screen on and off (or press F11).
 
 ## 5. Close
 

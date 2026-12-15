@@ -1,20 +1,25 @@
 # Hindi Yatra · Privacy policy
 
-*Last updated: 13 December 2026*
+*Last updated: 14 December 2026 (version 2.0.0)*
 
 Hindi Yatra is a game for learning Hindi. This policy covers every version of the game:
 the Microsoft Store version and the versions downloaded from this page.
 
 ## What the game collects
 
-**Nothing.** The game has no accounts, no sign-in, no advertising and no analytics. It does not
-send your name, progress or any other information anywhere.
+**Nothing.** The game has no online accounts, no sign-in to any service, no advertising and no
+analytics. It does not send your name, progress or any other information anywhere.
 
 ## What stays on your computer
 
-Your traveller name, age group, avatar, settings and learning progress are saved only on your
-own computer, so the game can remember them. Deleting the game's data (or uninstalling the
-Microsoft Store version) removes them.
+Each player's name, age group, avatar, settings, learning progress, hearts and stars, and daily
+routine are saved only on your own computer, so the game can remember them. The family's Admin
+account is also only on this computer: its password, recovery code and the players' PINs are
+kept only as secure one-way hashes, never as themselves.
+
+**Export** saves a player to a file that you choose, for example to move them to another computer.
+That file is yours, and the game never sends it anywhere. Deleting the game's data (or
+uninstalling the Microsoft Store version) removes everything.
 
 ## Internet use
 
